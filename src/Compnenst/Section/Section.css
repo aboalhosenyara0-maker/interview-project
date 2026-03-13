@@ -1,0 +1,18 @@
+
+
+section h1 {
+    margin-left: 70px;
+    margin-bottom: 56px;
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 32px;
+  }
+
+
+@media (max-width: 600px) {
+  section {
+    h1 {
+      font-size: 24px;
+    }
+  }
+}
